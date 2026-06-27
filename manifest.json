@@ -1,0 +1,21 @@
+{
+  "name": "Luxury Hotel Web Application",
+  "short_name": "LUXURY_HOTEL",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme-color": "#111111",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
