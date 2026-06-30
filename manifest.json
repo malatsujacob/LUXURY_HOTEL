@@ -17,5 +17,7 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ]
+  ],
+  "workbench.editor.empty.hint": "hidden",
+  "php.validate.executablePath": ""
 }
